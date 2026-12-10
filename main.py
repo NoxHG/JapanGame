@@ -470,6 +470,7 @@ PERKS = [
     ("Vampirismo", "lifesteal", 0.03, "+{}% do dano vira vida", "pct1"),
 ]
 
+# VG ESTEVE AQUI
 WEAPONS = {
     "pistola": dict(name="Pistola", cd=0.16, pellets=1, spread=0.04, mode="rand", speed=950, dmg=10,
                     pierce=0, bounce=0, life=1.3, snd="shoot", desc="Tiro único e preciso."),
